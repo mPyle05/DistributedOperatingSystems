@@ -82,7 +82,7 @@
           <mxGeometry height="80" width="120" x="190" y="305" as="geometry" />
         </mxCell>
         <mxCell id="k9M2pQ7xL4vR1nT8wZ3B-25" parent="k9M2pQ7xL4vR1nT8wZ3B-20" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="!need[e] OR (THIRSTY &amp;amp;&amp;amp; (s,v)&amp;lt;(s_num,u))?" vertex="1">
-          <mxGeometry height="90" width="160" x="30" y="400" as="geometry" />
+          <mxGeometry height="90" width="200" x="10" y="400" as="geometry" />
         </mxCell>
         <mxCell id="k9M2pQ7xL4vR1nT8wZ3B-26" parent="k9M2pQ7xL4vR1nT8wZ3B-20" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" value="&lt;div&gt;R5: hold_req[e] = true&lt;/div&gt;&lt;div&gt;send BOTTLE, hold_b[e] = false&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="187.5" x="10" y="525" as="geometry" />
