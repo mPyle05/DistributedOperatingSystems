@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="9">
   <diagram name="SleepingBarber" id="q4KUYjimReyfKSRsEQnM">
-    <mxGraphModel dx="2096" dy="770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2857" dy="1222" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -158,11 +158,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="m8ZPEb1Ne5TSeD3pPG6h-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Sleeping Barber&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="1120" x="-600" y="90" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="wNm3kMnYTFzo87cWr8wV" name="3Smokers">
-    <mxGraphModel dx="349" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1690" dy="1642" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -258,11 +261,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="KQ870EUpPCgphlQOugkZ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Three Barbers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="750" x="450" y="-2" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="X3lUjEBaxgR4xpI0EUoU" name="SleepingTA">
-    <mxGraphModel dx="1961" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2151" dy="1041" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -420,11 +426,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="BVewLHqErTn1eg8axcfQ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Sleeping TA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="1120" x="-230" y="120" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="8QKvChuPKPjvLk6PjLn0" name="ReadersWriters3rd">
-    <mxGraphModel dx="2678" dy="1116" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3074" dy="1351" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -616,11 +625,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="PYlBk9p9YQPeWXi-mgsB-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Readers Writers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="1127" x="-600" y="100" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="QhgBm9bknzSjIC6NJySW" name="Bridge_DeadlockFree">
-    <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2651" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -862,11 +874,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="deGm0bfsJ4dYjJQv-FXb-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Bridge - No Deadlocks&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="1040" x="-600" y="100" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="6bwMug01tWysIAeoeKKn" name="Bridge_StarvationFree">
-    <mxGraphModel dx="2634" dy="1328" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2128" dy="1027" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -992,11 +1007,14 @@
         <mxCell id="Sp-jhtO4f8RNcBywd-Xx-34" edge="1" parent="Sp-jhtO4f8RNcBywd-Xx-1" source="Sp-jhtO4f8RNcBywd-Xx-16" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="Sp-jhtO4f8RNcBywd-Xx-17">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="X8tx1sit0jLVc--hAtnG-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Bridge - No Starvation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="520" x="-300" y="100" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="OhuJo1FZ7diWJF6HWtUb" name="Monkeys_PartA">
-    <mxGraphModel dx="2278" dy="1116" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2151" dy="1041" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1122,11 +1140,14 @@
         <mxCell id="d72_3No32_Bpest_rEfS-34" edge="1" parent="d72_3No32_Bpest_rEfS-1" source="d72_3No32_Bpest_rEfS-16" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="d72_3No32_Bpest_rEfS-17">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="lcp2NuYi4ZZvagLQs7Dl-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Monkeys - Part A&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="520" x="-300" y="90" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="V2fDcGWkARMiLMzFdqD9" name="Monkeys_PartB">
-    <mxGraphModel dx="2634" dy="1328" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2278" dy="1116" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1266,11 +1287,14 @@
         <mxCell id="FWTHKvm8vosVWAfX-Jqx-38" edge="1" parent="FWTHKvm8vosVWAfX-Jqx-1" source="FWTHKvm8vosVWAfX-Jqx-18" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="FWTHKvm8vosVWAfX-Jqx-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="UsCX5UfMidltsSCXqC03-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Monkeys - Part B&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="520" x="-300" y="90" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="jH6o53A5Mn77m5fURveg" name="Students_PartC">
-    <mxGraphModel dx="1696" dy="770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1943" dy="917" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1368,6 +1392,9 @@
               <mxPoint x="410" y="680" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="hKInNe3zpuC45hr6NTvE-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Students - Part C&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="520" x="-300" y="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
